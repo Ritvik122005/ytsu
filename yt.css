@@ -1,0 +1,304 @@
+
+
+
+.video-preview{
+
+}
+.channel-picture{
+    
+}
+.video-info{
+    
+    width:200px
+}
+.profile{
+    width: 100%;
+    border-radius: 40px;
+}
+.title{
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+    margin-bottom: 10px;
+
+}
+.thumbnail-row1{
+
+    position: relative;
+}
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.author,.stats{
+   font-size: 12px;
+   color:rgb(96,96,96) 
+}
+.author{
+    margin-bottom: 4px;
+}
+.thumbnail{
+    width: 100%;
+      
+}
+.thumbnail2{
+    width: 100%;
+      
+}
+
+    
+
+
+
+
+.channel-picture{
+
+    width:50px;
+    vertical-align: top;
+}
+.video-info{
+    
+    width:200px;
+}
+.profile{
+    width: 100%;
+    border-radius: 40px;
+}
+.title{
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+    margin-bottom: 10px;
+
+}
+.thumbnal-row{
+    margin-bottom: 12px;
+}
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.author,.stats{
+   font-size: 12px;
+   color:rgb(96,96,96) 
+}
+.author{
+    margin-bottom: 4px;
+}
+.video-info-grid{
+    display:grid;
+    grid-template-columns: 60px 1fr;
+}
+.video-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px
+    ;
+}
+@media(max-width:600px){
+    .video-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+.video-preview{
+    transition: transform 0.2s;
+}
+
+.video-preview:hover{
+    transform: scale(1.1);
+}
+.headerr{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: azure;
+      border-bottom-width: 1px;
+      border-bottom-style: solid;
+      border-bottom-color: gray;
+      z-index:100 ;
+}
+.ls{
+
+
+    width: 150px;
+    align-items: center;
+    display: flex;
+   
+}
+.ms{
+    
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    
+
+}
+.rs{
+
+    width: 180px;
+    
+    display: flex;
+    align-items: center;
+justify-content: space-between;
+}
+.hamb{
+    height: 24px;
+     margin-left: 24px;
+    margin-right: 24px;
+}
+.ytlogo{
+    height:20px
+}
+.sb{
+    height: 40px;
+    width: 60px;
+    width: 60px;
+    
+    border-width: 1px;
+border-color: rgb(192,192,192);
+    border-style: solid;
+margin-right: 10px;
+position: relative;
+}
+.tooltip{
+    position: absolute;
+    background-color: gray;
+    color: azure;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-right: 4px;
+    padding-left: 4px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom: -30px;
+    opacity: 0;
+    pointer-events: none;
+}
+.sb:hover .tooltip{
+    opacity: 1;
+}
+.vs{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border:none;
+}
+.search{
+    flex: 1;
+    height: 36px;
+    border-radius: 2px;
+    border-width: 1px;
+    border-style: solid;
+    border-color:grey;
+    border-radius: 2px;
+
+
+}
+.search-icon{
+    height: 25px;
+    margin-top: 4px;
+}
+.upload-icon{
+    height: 24px;
+}
+.ya-icon{
+    height: 24px;
+}
+.notification-icon{
+height: 24px;
+}
+.notification-container{
+    
+position: relative;
+}
+.notification-count{
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: azure;
+    font-family: arial;
+    font-size: 11px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 10px;
+}
+.mycha-icon{
+    height: 24px;
+    border-radius: 16px;
+
+
+}
+body{
+    margin:0px ;
+    padding-top:60px ;
+    padding-left: 80px;
+}
+.sidebar{
+    position: fixed;
+    left: 0;
+    bottom:0;
+    top: 50px;
+    background-color: white;
+    width:72px;
+    z-index: 200;
+}
+.video-time{
+    background-color: black;
+    color:white;
+    position: absolute;
+    bottom:8px;
+    right:5px;
+    font-family: arial;
+    font-size: 12px;
+    font-weight: 500;
+    padding-left: 2px;
+    padding-right: 2px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+     border-radius: 2px;
+    
+}
+.sidebar-link{
+    
+    height: 75px;
+    margin-bottom: 1px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+flex-direction: column;
+
+}
+.sidebar-link:hover{
+    background-color: lightgray;
+   
+}
+.sidebar-link img{
+    
+    height: 24px;
+    margin-bottom: 4px;
+
+}
+.sidebar-link div{
+    
+    font-family: arial;
+    font-size: 12px;
+
+
+}
+
+
